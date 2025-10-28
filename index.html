@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Interactive Demo</title>
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Custom CSS -->
+    <link href="styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navbar Section -->
+    <section class="mb-5">
+        <h2 class="text-center">Navbar</h2>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Bootstrap Demo</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <!-- Navbar Code -->
+        <div class="container mt-3">
+            <button class="btn btn-outline-primary" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCode"
+                aria-expanded="false" aria-controls="navbarCode">
+                Show Navbar Code
+            </button>
+            <div class="collapse mt-2" id="navbarCode">
+                <div class="card card-body bg-light">
+                    <pre><code>&lt;nav class="navbar navbar-expand-lg navbar-dark bg-dark"&gt;
+    &lt;div class="container-fluid"&gt;
+        &lt;a class="navbar-brand" href="#"&gt;Bootstrap Demo&lt;/a&gt;
+        &lt;button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"&gt;
+            &lt;span class="navbar-toggler-icon"&gt;&lt;/span&gt;
+        &lt;/button&gt;
+        &lt;div class="collapse navbar-collapse" id="navbarNav"&gt;
+            &lt;ul class="navbar-nav ms-auto"&gt;
+                &lt;li class="nav-item"&gt;
+                    &lt;a class="nav-link active" href="#"&gt;Home&lt;/a&gt;
+                &lt;/li&gt;
+                &lt;li class="nav-item"&gt;
+                    &lt;a class="nav-link" href="#"&gt;About&lt;/a&gt;
+                &lt;/li&gt;
+                &lt;li class="nav-item"&gt;
+                    &lt;a class="nav-link" href="#"&gt;Contact&lt;/a&gt;
+                &lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/nav&gt;
+</code></pre>
+                    <div class="mt-3">
+                        <h6><strong>Bootstrap Classes Explained:</strong></h6>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span><code>navbar</code></span>
+                                <span class="badge bg-primary">Base navbar</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span><code>navbar-expand-lg</code></span>
+                                <span class="badge bg-success">Expand on large screens</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span><code>navbar-dark</code></span>
+                                <span class="badge bg-info">Dark theme text</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span><code>bg-dark</code></span>
+                                <span class="badge bg-dark">Dark background</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span><code>navbar-brand</code></span>
+                                <span class="badge bg-warning">Logo/brand name</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span><code>navbar-toggler</code></span>
+                                <span class="badge bg-secondary">Mobile menu button</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span><code>navbar-collapse</code></span>
+                                <span class="badge bg-primary">Collapsible menu</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span><code>navbar-nav</code></span>
+                                <span class="badge bg-success">Navigation list</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span><code>ms-auto</code></span>
+                                <span class="badge bg-info">Margin start auto (right align)</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span><code>nav-item</code> + <code>nav-link</code></span>
+                                <span class="badge bg-warning">Menu item & link</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span><code>active</code></span>
+                                <span class="badge bg-danger">Active menu item</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container my-5">
+
+        <!-- Buttons Section -->
+        <section class="mb-5">
+            <h2>Buttons</h2>
+            <p>Click these Bootstrap buttons to see different styles:</p>
+            <button type="button" class="btn btn-primary me-2">Primary</button>
+            <button type="button" class="btn btn-secondary me-2">Secondary</button>
+            <button type="button" class="btn btn-success me-2">Success</button>
+            <button type="button" class="btn btn-danger">Danger</button>
+            <!-- Buttons Code -->
+            <div class="mt-3">
+                <button class="btn btn-outline-primary" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#buttonsCode" aria-expanded="false" aria-controls="buttonsCode">
+                    Show Buttons Code
+                </button>
+                <div class="collapse mt-2" id="buttonsCode">
+                    <div class="card card-body bg-light">
+                        <pre><code>&lt;button type="button" class="btn btn-primary me-2"&gt;Primary&lt;/button&gt;
+&lt;button type="button" class="btn btn-secondary me-2"&gt;Secondary&lt;/button&gt;
+&lt;button type="button" class="btn btn-success me-2"&gt;Success&lt;/button&gt;
+&lt;button type="button" class="btn btn-danger"&gt;Danger&lt;/button&gt;
+</code></pre>
+                        <div class="mt-3">
+                            <h6><strong>Bootstrap Classes Explained:</strong></h6>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>btn</code></span>
+                                    <span class="badge bg-primary">Base button</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>btn-primary</code></span>
+                                    <span class="badge bg-primary">Primary color</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>btn-secondary</code></span>
+                                    <span class="badge bg-secondary">Secondary color</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>btn-success</code></span>
+                                    <span class="badge bg-success">Success color</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>btn-danger</code></span>
+                                    <span class="badge bg-danger">Danger color</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>me-2</code></span>
+                                    <span class="badge bg-info">Margin end (2 units)</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-start">
+                                    <span><code>Note:</code></span>
+                                    me-1 → margin-end: 0.25rem (4px) <br>
+
+                                    me-2 → margin-end: 0.5rem (8px)<br>
+
+                                    me-3 → margin-end: 1rem (16px)<br>
+
+                                    me-4 → margin-end: 1.5rem (24px)<br>
+
+                                    me-5 → margin-end: 3rem (48px)<br>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cards Section -->
+        <section class="mb-5">
+            <h2>Cards</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Card 1</h5>
+                            <p class="card-text">This is a sample Bootstrap card with some content.</p>
+                            <a href="#" class="btn btn-primary">Go somewhere</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Card 2</h5>
+                            <p class="card-text">Another card with different content.</p>
+                            <a href="#" class="btn btn-primary">Go somewhere</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Cards Code -->
+            <div class="mt-3">
+                <button class="btn btn-outline-primary" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#cardsCode" aria-expanded="false" aria-controls="cardsCode">
+                    Show Cards Code
+                </button>
+                <div class="collapse mt-2" id="cardsCode">
+                    <div class="card card-body bg-light">
+                        <pre><code>&lt;div class="row"&gt;
+    &lt;div class="col-md-4"&gt;
+        &lt;div class="card"&gt;
+            &lt;div class="card-body"&gt;
+                &lt;h5 class="card-title"&gt;Card 1&lt;/h5&gt;
+                &lt;p class="card-text"&gt;This is a sample Bootstrap card.&lt;/p&gt;
+                &lt;a href="#" class="btn btn-primary"&gt;Go somewhere&lt;/a&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class="col-md-4"&gt;
+        &lt;div class="card"&gt;
+            &lt;div class="card-body"&gt;
+                &lt;h5 class="card-title"&gt;Card 2&lt;/h5&gt;
+                &lt;p class="card-text"&gt;Another card.&lt;/p&gt;
+                &lt;a href="#" class="btn btn-primary"&gt;Go somewhere&lt;/a&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+</code></pre>
+                        <div class="mt-3">
+                            <h6><strong>Bootstrap Classes Explained:</strong></h6>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>row</code></span>
+                                    <span class="badge bg-primary">Grid row</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>col-md-4</code></span>
+                                    <span class="badge bg-success">4/12 columns on medium+</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>card</code></span>
+                                    <span class="badge bg-info">Card container</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>card-body</code></span>
+                                    <span class="badge bg-warning">Card content area</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>card-title</code></span>
+                                    <span class="badge bg-secondary">Card title styling</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>card-text</code></span>
+                                    <span class="badge bg-dark">Card text styling</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grid Section -->
+        <section class="mb-5">
+            <h2>Grid System</h2>
+            <p>Demonstrating Bootstrap's responsive grid system with different column sizes:</p>
+            <div class="row mb-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3 p-2">
+                    <div class="border bg-light p-3">col-12 col-sm-6 col-md-4 col-lg-3</div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3 p-2">
+                    <div class="border bg-light p-3">col-12 col-sm-6 col-md-4 col-lg-3</div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3 p-2">
+                    <div class="border bg-light p-3">col-12 col-sm-6 col-md-4 col-lg-3</div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3 p-2">
+                    <div class="border bg-light p-3">col-12 col-sm-6 col-md-4 col-lg-3</div>
+                </div>
+            </div>
+            <!-- Grid Code -->
+            <div class="mt-3">
+                <button class="btn btn-outline-primary" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#gridCode" aria-expanded="false" aria-controls="gridCode">
+                    Show Grid Code
+                </button>
+                <div class="collapse mt-2" id="gridCode">
+                    <div class="card card-body bg-light">
+                        <pre><code>&lt;div class="row mb-3"&gt;
+    &lt;div class="col-12 col-sm-6 col-md-4 col-lg-3 p-2"&gt;
+        &lt;div class="border bg-light p-3"&gt;col-12 col-sm-6 col-md-4 col-lg-3&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class="col-12 col-sm-6 col-md-4 col-lg-3 p-2"&gt;
+        &lt;div class="border bg-light p-3"&gt;col-12 col-sm-6 col-md-4 col-lg-3&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class="col-12 col-sm-6 col-md-4 col-lg-3 p-2"&gt;
+        &lt;div class="border bg-light p-3"&gt;col-12 col-sm-6 col-md-4 col-lg-3&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class="col-12 col-sm-6 col-md-4 col-lg-3 p-2"&gt;
+        &lt;div class="border bg-light p-3"&gt;col-12 col-sm-6 col-md-4 col-lg-3&lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+</code></pre>
+                        <div class="mt-3">
+                            <h6><strong>Bootstrap Classes Explained:</strong></h6>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>row</code></span>
+                                    <span class="badge bg-primary">Grid row container</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>col-12</code></span>
+                                    <span class="badge bg-success">Full width on XS</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>col-sm-6</code></span>
+                                    <span class="badge bg-info">6/12 on SM+</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>col-md-4</code></span>
+                                    <span class="badge bg-warning">4/12 on MD+</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>col-lg-3</code></span>
+                                    <span class="badge bg-secondary">3/12 on LG+</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>mb-3</code></span>
+                                    <span class="badge bg-danger">Margin bottom (3 units)</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>p-2</code></span>
+                                    <span class="badge bg-dark">Padding (2 units)</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>border</code></span>
+                                    <span class="badge bg-light text-dark">Border around element</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>bg-light</code></span>
+                                    <span class="badge bg-light text-dark">Light background</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Table Section -->
+        <section class="mb-5">
+            <h2>Table</h2>
+            <p>A responsive table with hover and striped styles:</p>
+            <table class="table table-striped table-hover">
+                <thead>
+                    <tr>
+                        <th scope="col">#</th>
+                        <th scope="col">Name</th>
+                        <th scope="col">Role</th>
+                        <th scope="col">Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">1</th>
+                        <td>Alice</td>
+                        <td>Developer</td>
+                        <td>Active</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">2</th>
+                        <td>Bob</td>
+                        <td>Designer</td>
+                        <td>Inactive</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">3</th>
+                        <td>Charlie</td>
+                        <td>Manager</td>
+                        <td>Active</td>
+                    </tr>
+                </tbody>
+            </table>
+            <!-- Table Code -->
+            <div class="mt-3">
+                <button class="btn btn-outline-primary" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#tableCode" aria-expanded="false" aria-controls="tableCode">
+                    Show Table Code
+                </button>
+                <div class="collapse mt-2" id="tableCode">
+                    <div class="card card-body bg-light">
+                        <pre><code>&lt;table class="table table-striped table-hover"&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th scope="col"&gt;#&lt;/th&gt;
+            &lt;th scope="col"&gt;Name&lt;/th&gt;
+            &lt;th scope="col"&gt;Role&lt;/th&gt;
+            &lt;th scope="col"&gt;Status&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;th scope="row"&gt;1&lt;/th&gt;
+            &lt;td&gt;Alice&lt;/td&gt;
+            &lt;td&gt;Developer&lt;/td&gt;
+            &lt;td&gt;Active&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+&lt;/table&gt;
+</code></pre>
+                        <div class="mt-3">
+                            <h6><strong>Bootstrap Classes Explained:</strong></h6>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>table</code></span>
+                                    <span class="badge bg-primary">Base table styling</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>table-striped</code></span>
+                                    <span class="badge bg-success">Alternating row colors</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>table-hover</code></span>
+                                    <span class="badge bg-info">Hover effect on rows</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Accordion Section -->
+        <section class="mb-5">
+            <h2>Accordion</h2>
+            <p>An accordion (collapsible content) to toggle information:</p>
+            <div class="accordion" id="accordionExample">
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            Item #1
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+                        data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            This is the first item's accordion body. You can add any content here.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            Item #2
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                        data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            This is the second item's accordion body. Click to expand or collapse.
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Accordion Code -->
+            <div class="mt-3">
+                <button class="btn btn-outline-primary" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#accordionCode" aria-expanded="false" aria-controls="accordionCode">
+                    Show Accordion Code
+                </button>
+                <div class="collapse mt-2" id="accordionCode">
+                    <div class="card card-body bg-light">
+                        <pre><code>&lt;div class="accordion" id="accordionExample"&gt;
+    &lt;div class="accordion-item"&gt;
+        &lt;h2 class="accordion-header" id="headingOne"&gt;
+            &lt;button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"&gt;
+                Item #1
+            &lt;/button&gt;
+        &lt;/h2&gt;
+        &lt;div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample"&gt;
+            &lt;div class="accordion-body"&gt;
+                This is the first item's accordion body.
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+</code></pre>
+                        <div class="mt-3">
+                            <h6><strong>Bootstrap Classes Explained:</strong></h6>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>accordion</code></span>
+                                    <span class="badge bg-primary">Accordion container</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>accordion-item</code></span>
+                                    <span class="badge bg-success">Single accordion item</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>accordion-header</code></span>
+                                    <span class="badge bg-info">Header container</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>accordion-button</code></span>
+                                    <span class="badge bg-warning">Toggle button</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>collapsed</code></span>
+                                    <span class="badge bg-secondary">Collapsed state</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>accordion-collapse</code></span>
+                                    <span class="badge bg-danger">Collapsible content</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>collapse show</code></span>
+                                    <span class="badge bg-dark">Visible state</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>accordion-body</code></span>
+                                    <span class="badge bg-light text-dark">Body content area</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Alert Section -->
+        <section class="mb-5">
+            <h2>Alert</h2>
+            <p>A dismissible alert to display important information:</p>
+            <div class="alert alert-warning alert-dismissible fade show" role="alert">
+                <strong>Heads up!</strong> This is a sample Bootstrap alert with a close button.
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+            <!-- Alert Code -->
+            <div class="mt-3">
+                <button class="btn btn-outline-primary" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#alertCode" aria-expanded="false" aria-controls="alertCode">
+                    Show Alert Code
+                </button>
+                <div class="collapse mt-2" id="alertCode">
+                    <div class="card card-body bg-light">
+                        <pre><code>&lt;div class="alert alert-warning alert-dismissible fade show" role="alert"&gt;
+    &lt;strong&gt;Heads up!&lt;/strong&gt; This is a sample Bootstrap alert.
+    &lt;button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"&gt;&lt;/button&gt;
+&lt;/div&gt;
+</code></pre>
+                        <div class="mt-3">
+                            <h6><strong>Bootstrap Classes Explained:</strong></h6>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>alert</code></span>
+                                    <span class="badge bg-primary">Base alert styling</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>alert-warning</code></span>
+                                    <span class="badge bg-warning">Warning color</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>alert-dismissible</code></span>
+                                    <span class="badge bg-success">Can be dismissed</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>fade show</code></span>
+                                    <span class="badge bg-info">Fade animation + visible</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>btn-close</code></span>
+                                    <span class="badge bg-danger">Close button</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tabs Section -->
+        <section class="mb-5">
+            <h2>Tabs</h2>
+            <p>Navigate between different content sections using tabs:</p>
+            <ul class="nav nav-tabs" id="myTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="home-tab" data-bs-toggle="tab" data-bs-target="#home"
+                        type="button" role="tab" aria-controls="home" aria-selected="true">Home</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#profile"
+                        type="button" role="tab" aria-controls="profile" aria-selected="false">Profile</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="contact-tab" data-bs-toggle="tab" data-bs-target="#contact"
+                        type="button" role="tab" aria-controls="contact" aria-selected="false">Contact</button>
+                </li>
+            </ul>
+            <div class="tab-content" id="myTabContent">
+                <div class="tab-pane fade show active" id="home" role="tabpanel" aria-labelledby="home-tab">This is the
+                    Home tab content.</div>
+                <div class="tab-pane fade" id="profile" role="tabpanel" aria-labelledby="profile-tab">This is the
+                    Profile tab content.</div>
+                <div class="tab-pane fade" id="contact" role="tabpanel" aria-labelledby="contact-tab">This is the
+                    Contact tab content.</div>
+            </div>
+            <!-- Tabs Code -->
+            <div class="mt-3">
+                <button class="btn btn-outline-primary" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#tabsCode" aria-expanded="false" aria-controls="tabsCode">
+                    Show Tabs Code
+                </button>
+                <div class="collapse mt-2" id="tabsCode">
+                    <div class="card card-body bg-light">
+                        <pre><code>&lt;ul class="nav nav-tabs" id="myTab" role="tablist"&gt;
+    &lt;li class="nav-item" role="presentation"&gt;
+        &lt;button class="nav-link active" id="home-tab" data-bs-toggle="tab" data-bs-target="#home" 
+                type="button" role="tab" aria-controls="home" aria-selected="true"&gt;Home&lt;/button&gt;
+    &lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class="tab-content" id="myTabContent"&gt;
+    &lt;div class="tab-pane fade show active" id="home" role="tabpanel" aria-labelledby="home-tab"&gt;
+        Tab content here
+    &lt;/div&gt;
+&lt;/div&gt;
+</code></pre>
+                        <div class="mt-3">
+                            <h6><strong>Bootstrap Classes Explained:</strong></h6>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>nav nav-tabs</code></span>
+                                    <span class="badge bg-primary">Tabbed navigation</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>nav-item</code></span>
+                                    <span class="badge bg-success">Tab item</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>nav-link</code></span>
+                                    <span class="badge bg-info">Tab link</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>active</code></span>
+                                    <span class="badge bg-warning">Active tab</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>tab-content</code></span>
+                                    <span class="badge bg-secondary">Tab content container</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>tab-pane</code></span>
+                                    <span class="badge bg-danger">Single tab panel</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>fade show active</code></span>
+                                    <span class="badge bg-dark">Fade + visible + active</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dropdowns Section -->
+        <section class="mb-5">
+            <h2>Dropdowns</h2>
+            <p>A dropdown menu for additional options:</p>
+            <div class="dropdown">
+                <button class="btn btn-primary dropdown-toggle" type="button" id="dropdownMenuButton"
+                    data-bs-toggle="dropdown" aria-expanded="false">
+                    Dropdown
+                </button>
+                <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+                    <li><a class="dropdown-item" href="#">Action</a></li>
+                    <li><a class="dropdown-item" href="#">Another action</a></li>
+                    <li><a class="dropdown-item" href="#">Something else here</a></li>
+                </ul>
+            </div>
+            <!-- Dropdowns Code -->
+            <div class="mt-3">
+                <button class="btn btn-outline-primary" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#dropdownsCode" aria-expanded="false" aria-controls="dropdownsCode">
+                    Show Dropdowns Code
+                </button>
+                <div class="collapse mt-2" id="dropdownsCode">
+                    <div class="card card-body bg-light">
+                        <pre><code>&lt;div class="dropdown"&gt;
+    &lt;button class="btn btn-primary dropdown-toggle" type="button" 
+            id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false"&gt;
+        Dropdown
+    &lt;/button&gt;
+    &lt;ul class="dropdown-menu" aria-labelledby="dropdownMenuButton"&gt;
+        &lt;li&gt;&lt;a class="dropdown-item" href="#"&gt;Action&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a class="dropdown-item" href="#"&gt;Another action&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+&lt;/div&gt;
+</code></pre>
+                        <div class="mt-3">
+                            <h6><strong>Bootstrap Classes Explained:</strong></h6>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>dropdown</code></span>
+                                    <span class="badge bg-primary">Dropdown container</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>dropdown-toggle</code></span>
+                                    <span class="badge bg-success">Toggle button</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>dropdown-menu</code></span>
+                                    <span class="badge bg-info">Dropdown menu</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>dropdown-item</code></span>
+                                    <span class="badge bg-warning">Menu item</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modal Section -->
+        <section class="mb-5">
+            <h2>Modal</h2>
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                Launch Demo Modal
+            </button>
+            <!-- Modal Code -->
+            <div class="mt-3">
+                <button class="btn btn-outline-primary" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#modalCode" aria-expanded="false" aria-controls="modalCode">
+                    Show Modal Code
+                </button>
+                <div class="collapse mt-2" id="modalCode">
+                    <div class="card card-body bg-light">
+                        <pre><code>&lt;button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal"&gt;
+    Launch Demo Modal
+&lt;/button&gt;
+
+&lt;div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true"&gt;
+    &lt;div class="modal-dialog"&gt;
+        &lt;div class="modal-content"&gt;
+            &lt;div class="modal-header"&gt;
+                &lt;h5 class="modal-title" id="exampleModalLabel"&gt;Sample Modal&lt;/h5&gt;
+                &lt;button type="button" class="btn-close" data-bs-dismiss="modal"&gt;&lt;/button&gt;
+            &lt;/div&gt;
+            &lt;div class="modal-body"&gt;
+                Modal content here
+            &lt;/div&gt;
+            &lt;div class="modal-footer"&gt;
+                &lt;button class="btn btn-secondary" data-bs-dismiss="modal"&gt;Close&lt;/button&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+</code></pre>
+                        <div class="mt-3">
+                            <h6><strong>Bootstrap Classes Explained:</strong></h6>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>modal</code></span>
+                                    <span class="badge bg-primary">Modal container</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>fade</code></span>
+                                    <span class="badge bg-success">Fade animation</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>modal-dialog</code></span>
+                                    <span class="badge bg-info">Modal dialog</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>modal-content</code></span>
+                                    <span class="badge bg-warning">Modal content wrapper</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>modal-header</code></span>
+                                    <span class="badge bg-secondary">Header section</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>modal-title</code></span>
+                                    <span class="badge bg-danger">Title styling</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>modal-body</code></span>
+                                    <span class="badge bg-dark">Body content</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span><code>modal-footer</code></span>
+                                    <span class="badge bg-light text-dark">Footer section</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Sample Modal</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    This is a Bootstrap modal. You can add any content here!
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary">Save changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS and Popper.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
+        integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
